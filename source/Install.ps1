@@ -1,4 +1,4 @@
-param([switch]$AutoStart,[switch]$StartNow,[string]$CertificateThumbprint,[switch]$WaitForLocalExit,[switch]$Update)
+﻿param([switch]$AutoStart,[switch]$StartNow,[string]$CertificateThumbprint,[switch]$WaitForLocalExit,[switch]$Update)
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'AutoStart.ps1')
 . (Join-Path $PSScriptRoot 'PackageTransaction.ps1')
@@ -16,10 +16,10 @@ if ($meta.UIAccess) {
     if ($StartNow) { throw 'Start UIAccess later from a normal user shell.' }
     $cert=Get-Item -LiteralPath "Cert:\LocalMachine\My\$CertificateThumbprint" -ErrorAction Stop
     if (!$cert.HasPrivateKey) { throw 'Certificate has no private key.' }
-    $dest=Join-Path $env:ProgramFiles 'GlazeWM Ultra Aurora'
+    $dest=Join-Path $env:ProgramFiles 'AuroraWM'
 } else {
     if ($admin) { throw 'Install normal mode from a non-elevated shell.' }
-    $dest=Join-Path $env:LOCALAPPDATA 'Programs\GlazeWM Ultra Aurora'
+    $dest=Join-Path $env:LOCALAPPDATA 'Programs\AuroraWM'
 }
 $cfg=Join-Path $HOME '.glzr\glazewm\ultra-preview\config.native.yaml'
 $names=@('glazewm.exe','glazewm-cli.exe','glazewm-watcher.exe')

@@ -1,4 +1,4 @@
-# AuroraWM — source workspace
+﻿# AuroraWM — source workspace
 
 > **Development candidate (Phase 1C).** Phase 1B passed local Windows tests; Phase 1C is not yet Windows-validated. Replace WM, CLI and Watcher together (Watcher now requires parent creation time). Only manifest-owned packages support `-Update`; explicit `Rollback.ps1 -RecoverInterrupted` restores a missing destination from a verified `.previous-*` backup. No V3 migration or live replacement before acceptance. [Phase 1C acceptance](docs/PHASE_1C_ACCEPTANCE.md).
 
@@ -27,12 +27,12 @@ powershell -ExecutionPolicy Bypass -File .\Build.ps1
 powershell -ExecutionPolicy Bypass -File .\Install.ps1 -AutoStart -StartNow
 ```
 
-The default installation needs no administrator rights and does **not** enable UIAccess. It installs to `%LOCALAPPDATA%\Programs\GlazeWM Ultra Aurora`. Omit `-AutoStart` for a trial. The scripts preserve an existing `~/.glzr/glazewm/ultra-preview/config.native.yaml`. That filename and directory are intentional: the native bar and session engine use them as opt-in markers. Do not rename them. No previous patch archives are required. Build outputs are in `dist/`. GitHub Actions builds the unsigned standard package; download the artifact after a successful run, extract it and run `Install.ps1` with the same switches. Verify source and build provenance before running unsigned programs.
+The default installation needs no administrator rights and does **not** enable UIAccess. It installs to `%LOCALAPPDATA%\Programs\AuroraWM`. Omit `-AutoStart` for a trial. The scripts preserve an existing `~/.glzr/glazewm/ultra-preview/config.native.yaml`. That filename and directory are intentional: the native bar and session engine use them as opt-in markers. Do not rename them. No previous patch archives are required. Build outputs are in `dist/`. GitHub Actions builds the unsigned standard package; download the artifact after a successful run, extract it and run `Install.ps1` with the same switches. Verify source and build provenance before running unsigned programs.
 
 Manual start:
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\GlazeWM Ultra Aurora\glazewm.exe" start --config "$HOME\.glzr\glazewm\ultra-preview\config.native.yaml"
+& "$env:LOCALAPPDATA\Programs\AuroraWM\glazewm.exe" start --config "$HOME\.glzr\glazewm\ultra-preview\config.native.yaml"
 ```
 
 To update or uninstall, exit GlazeWM cleanly using Alt+Shift+E, then run `powershell -ExecutionPolicy Bypass -File .\Uninstall.ps1` from the repository. Rebuild/reinstall as desired. Config and session files are retained. Do not run old and new managers concurrently.

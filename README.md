@@ -1,4 +1,4 @@
-# AuroraWM v1.1 — Universal Hardware Monitoring
+﻿# AuroraWM v1.1 — Universal Hardware Monitoring
 
 <img src="source/resources/assets/logo.svg" width="96" alt="AuroraWM icon">
 
@@ -26,10 +26,10 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -CreateLoc
 Alternatively, use `-CertificateThumbprint <thumbprint>` with an existing locally trusted code-signing certificate in LocalMachine\My. Do not distribute private keys. UIAccess binaries must be signed and installed in a protected location. The installer refuses an existing WM or conflicting autostart. Start the WM from a **normal** (not elevated) shell:
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\GlazeWM-Ultra-Production\Start-AuroraFinal.ps1"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\AuroraWM\Start.ps1"
 ```
 
-Autostart is enabled. The public theme and hotkeys are copied to `%USERPROFILE%\.glzr\glazewm\aurora-final\ultra-preview\config.native.yaml`. Alt+E uses Aurora Explorer's App Paths registration; install Aurora Explorer separately. Zen and the ComfyUI Alt+N shortcut require those applications independently; the ComfyUI path is an example. Win+E stays with Windows Explorer.
+The application is installed under `C:\Program Files\AuroraWM`. Autostart is enabled under `AuroraWM Production`. Existing migrated installations may retain their previous launcher location. The public theme and hotkeys are copied to `%USERPROFILE%\.glzr\glazewm\aurora-final\ultra-preview\config.native.yaml`. Alt+E uses Aurora Explorer's App Paths registration; install Aurora Explorer separately. Zen and the ComfyUI Alt+N shortcut require those applications independently; the ComfyUI path is an example. Win+E stays with Windows Explorer.
 
 ## Optional AMD / Intel temperature monitoring
 
@@ -52,5 +52,7 @@ Exit WM normally with Ctrl+Alt+Shift+E, then run `Uninstall.ps1` elevated. Sessi
 AuroraWM is based on [GlazeWM](https://github.com/glzr-io/glazewm) and retains its GPL-3.0 license and attribution in `source/LICENSE.md` and upstream documentation. Release v1.1 updates the hardware monitoring package; the unchanged WM executable still displays AuroraWM v1.0 (Windows version resource 1.0.0.0). Internal executable names, config paths, IPC names and recovery identifiers are retained for compatibility. They are not the product brand.
 
 ## Release notes
+
+This packaging revision uses the new AuroraWM installation directory for fresh installs, source builds, uninstall and rollback. Existing migrated installations retain their working configuration directory and internal protocol identifiers. No executable was rebuilt.
 
 This is a captured working installation, not a newly tested Windows 11 build. The update preserves the existing WM executable and verifies the tested collector against its local build record. Review source and binaries before publishing, including third-party license and attribution requirements. Personal session data, credentials, private keys and the AMD SDK are not included. The release binaries are separately packaged from the source tree; new-machine signing occurs locally.

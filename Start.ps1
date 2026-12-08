@@ -1,7 +1,7 @@
-$ErrorActionPreference='Stop'
+﻿$ErrorActionPreference='Stop'
 $admin=([Security.Principal.WindowsPrincipal]::new([Security.Principal.WindowsIdentity]::GetCurrent())).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 if ($admin) { throw 'Start WM from a normal user shell.' }
-$bin=Join-Path $env:ProgramFiles 'GlazeWM Ultra Aurora'
+$bin=Join-Path $env:ProgramFiles 'AuroraWM'
 $cfg=Join-Path $HOME '.glzr\glazewm\aurora-final\ultra-preview\config.native.yaml'
 if (Get-Process glazewm,glazewm-watcher -ErrorAction SilentlyContinue) { return }
 if (!(Test-Path $cfg)) { throw 'Configuration missing.' }

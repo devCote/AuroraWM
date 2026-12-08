@@ -3,14 +3,14 @@ param([switch]$CreateLocalCertificate,[string]$CertificateThumbprint,[switch]$Bu
 $ErrorActionPreference='Stop'
 $identity=[Security.Principal.WindowsIdentity]::GetCurrent()
 if (!([Security.Principal.WindowsPrincipal]::new($identity)).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Run this installer elevated, using the same desktop account. Start WM afterwards from a normal shell.' }
-$dest=Join-Path $env:ProgramFiles 'GlazeWM Ultra Aurora'
+$dest=Join-Path $env:ProgramFiles 'AuroraWM'
 $cfg=Join-Path $HOME '.glzr\glazewm\aurora-final\ultra-preview\config.native.yaml'
-$launcher=Join-Path $env:LOCALAPPDATA 'GlazeWM-Ultra-Production\Start-AuroraFinal.ps1'
+$launcher=Join-Path $env:LOCALAPPDATA 'AuroraWM\Start.ps1'
 $run='HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'
-$runName='GlazeWM Ultra Aurora Production'
-if ((Test-Path $dest) -or (Test-Path $cfg) -or (Test-Path $launcher)) { throw 'Existing WM installation or configuration. Fresh install only; no changes.' }
+$runName='AuroraWM Production'
+if ((Test-Path $dest) -or (Test-Path (Join-Path $env:ProgramFiles 'GlazeWM Ultra Aurora')) -or (Test-Path (Join-Path $env:LOCALAPPDATA 'GlazeWM-Ultra-Production\Start-AuroraFinal.ps1')) -or (Test-Path $cfg) -or (Test-Path $launcher)) { throw 'Existing WM installation or configuration. Fresh install only; no changes.' }
 if (Get-Process glazewm,glazewm-watcher -ErrorAction SilentlyContinue) { throw 'Exit existing WM first.' }
-if (Test-Path $run) { $k=Get-Item $run; foreach ($n in 'GlazeWM','GlazeWM Ultra Aurora',$runName) { if ($null -ne $k.GetValue($n,$null)) { throw "Existing WM autostart: $n" } } }
+if (Test-Path $run) { $k=Get-Item $run; foreach ($n in 'GlazeWM','GlazeWM Ultra Aurora','GlazeWM Ultra Aurora Production',$runName) { if ($null -ne $k.GetValue($n,$null)) { throw "Existing WM autostart: $n" } } }
 foreach ($dll in 'vcruntime140.dll','vcruntime140_1.dll','msvcp140.dll') { if (!(Test-Path "$env:WINDIR\System32\$dll")) { throw 'Install Microsoft Visual C++ x64 Redistributable first: https://aka.ms/vc14/vc_redist.x64.exe' } }
 if ($CreateLocalCertificate -and $CertificateThumbprint) { throw 'Choose one certificate option.' }
 if (!$CreateLocalCertificate -and $CertificateThumbprint -notmatch '^[0-9A-Fa-f]{40}$') { throw 'Provide -CertificateThumbprint or explicitly authorize -CreateLocalCertificate.' }

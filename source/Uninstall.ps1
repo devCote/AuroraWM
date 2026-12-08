@@ -1,4 +1,4 @@
-param([switch]$UIAccess,[switch]$WaitForLocalExit)
+﻿param([switch]$UIAccess,[switch]$WaitForLocalExit)
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'AutoStart.ps1')
 . (Join-Path $PSScriptRoot 'PackageTransaction.ps1')
@@ -7,7 +7,7 @@ if ([bool]$UIAccess -ne $admin) { throw 'Use an elevated shell only for UIAccess
 Invoke-AuroraInstallLock {
 Assert-AuroraStopped -WaitForLocalExit:$WaitForLocalExit
 $root=if ($UIAccess) {$env:ProgramFiles} else {Join-Path $env:LOCALAPPDATA 'Programs'}
-$dest=Join-Path $root 'GlazeWM Ultra Aurora'
+$dest=Join-Path $root 'AuroraWM'
 $run='HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'
 if (Test-Path -LiteralPath $dest) {
     Assert-AuroraPackage $dest ([bool]$UIAccess)
@@ -23,6 +23,6 @@ if (Test-Path -LiteralPath $dest) {
     }
     [IO.Directory]::Delete($dest,$false)
 }
-Write-Host 'Removed application. Configuration, session history, AMD SDK and certificates preserved.'
+Write-Host 'Removed application. Configuration, session history, optional sensors and certificates preserved.'
 
 }

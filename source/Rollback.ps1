@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param([Parameter(Mandatory)][string]$BackupDirectory,[switch]$UIAccess,[switch]$WaitForLocalExit,[switch]$RecoverInterrupted)
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'AutoStart.ps1')
@@ -6,7 +6,7 @@ $ErrorActionPreference='Stop'
 $admin=([Security.Principal.WindowsPrincipal]::new([Security.Principal.WindowsIdentity]::GetCurrent())).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 if ([bool]$UIAccess -ne $admin) { throw 'Use an elevated shell only for UIAccess rollback.' }
 $root=if ($UIAccess) {$env:ProgramFiles} else {Join-Path $env:LOCALAPPDATA 'Programs'}
-$dest=Join-Path $root 'GlazeWM Ultra Aurora'
+$dest=Join-Path $root 'AuroraWM'
 $backup=[IO.Path]::GetFullPath($BackupDirectory)
 if (!$backup.StartsWith("$dest.previous-",[StringComparison]::OrdinalIgnoreCase)) { throw 'Select an explicit Aurora backup directory.' }
 Invoke-AuroraInstallLock {
