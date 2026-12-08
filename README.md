@@ -1,4 +1,4 @@
-# AuroraWM v1.0
+# AuroraWM v1.1 — Universal Hardware Monitoring
 
 <img src="source/resources/assets/logo.svg" width="96" alt="AuroraWM icon">
 
@@ -20,7 +20,7 @@ A Windows x64 tiling window manager derived from GlazeWM, with the native Aurora
 3. Open Windows PowerShell as administrator under the same account used for the desktop. For a personal installation, explicitly authorize creating a dedicated local, non-exportable code-signing key and adding its public certificate to the machine trust stores:
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -CreateLocalCertificate
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -CreateLocalCertificate -InstallSensors
 ```
 
 Alternatively, use `-CertificateThumbprint <thumbprint>` with an existing locally trusted code-signing certificate in LocalMachine\My. Do not distribute private keys. UIAccess binaries must be signed and installed in a protected location. The installer refuses an existing WM or conflicting autostart. Start the WM from a **normal** (not elevated) shell:
@@ -31,22 +31,26 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\Glaze
 
 Autostart is enabled. The public theme and hotkeys are copied to `%USERPROFILE%\.glzr\glazewm\aurora-final\ultra-preview\config.native.yaml`. Alt+E uses Aurora Explorer's App Paths registration; install Aurora Explorer separately. Zen and the ComfyUI Alt+N shortcut require those applications independently; the ComfyUI path is an example. Win+E stays with Windows Explorer.
 
-## Optional AMD temperature collector
+## Optional AMD / Intel temperature monitoring
 
-If the release has a `sensors` directory, install the official AMD Ryzen Master Monitoring SDK 3.1.x on supported AMD hardware, then run `sensors\Install.ps1` elevated. The AMD SDK and drivers are not bundled. The original sensor installer verifies that a fresh valid sensor frame is being received. For source builds, `source\sensors\Build-RustSensors.ps1` builds the optional bridge and collector; it retains its original protocol validation. No collector is required for basic WM operation. Remove it separately via its `Uninstall.ps1` if installed.
+The native Rust HardwareSensors collector uses PawnIO instead of the AMD Ryzen Master Monitoring SDK. The release bundles the tested collector executable, not the third-party driver or modules. The installer fetches the pinned official PawnIO 2.2.0 installer and signed modules 0.2.11 with SHA-256 verification. Review the driver setup and keep its default restricted access. No browser, .NET, AMD SDK or C++ bridge is needed.
+
+`-InstallSensors` enables this optional feature. To install it after installing WM, run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\sensors\Install.ps1 -InstallDriver` as administrator (in a source checkout use `source\sensors` instead). For source builds, append `-BuildFromSource`. On a fresh PC no Rust toolchain is needed for the binary release. On unsupported hardware the sensor installation reports failure; WM remains installed.
+
+AMD Ryzen 7 7700: live temperature samples and Top Bar display confirmed. Intel package-temperature backend implemented but not yet tested on real Intel hardware; support varies by CPU. No claim of calibrated absolute accuracy or complete model coverage. No additional tray icon or new permanent user-mode process beyond HardwareSensors.
 
 ## Build from source
 
-Install Rust via rustup, Visual Studio Build Tools (Desktop development with C++, x64 MSVC and Windows SDK), and the x86_64-pc-windows-msvc target for the nightly toolchain specified by `source/rust-toolchain.toml`. Run `Install.ps1 -BuildFromSource -CreateLocalCertificate` elevated from the source repository. The locked Cargo release build is used; no WM unit/regression suite is run by the new installer. The original upstream build and validation scripts are retained as applicable; the workflow under `source/.github` is not an active repository workflow.
+Install Rust via rustup, Visual Studio Build Tools (Desktop development with C++, x64 MSVC and Windows SDK), and the x86_64-pc-windows-msvc target for the nightly toolchain specified by `source/rust-toolchain.toml`. Run `Install.ps1 -BuildFromSource -CreateLocalCertificate -InstallSensors` elevated from the source repository. The locked Cargo release build is used; no WM unit/regression suite is run by the new installer. The original upstream build and validation scripts are retained as applicable; the workflow under `source/.github` is not an active repository workflow.
 
 ## Uninstall
 
-Exit WM normally with Ctrl+Alt+Shift+E, then run `Uninstall.ps1` elevated. Session data, configuration, local certificates and the optional AMD collector are retained. Do not remove a trusted certificate shared by other applications.
+Exit WM normally with Ctrl+Alt+Shift+E, then run `Uninstall.ps1` elevated. Session data, configuration, local certificates and the optional PawnIO collector are retained. Do not remove a trusted certificate shared by other applications.
 
 ## License and compatibility
 
-AuroraWM is based on [GlazeWM](https://github.com/glzr-io/glazewm) and retains its GPL-3.0 license and attribution in `source/LICENSE.md` and upstream documentation. The version shown in the tray is AuroraWM v1.0 (Windows version resource 1.0.0.0). Internal executable names, config paths, IPC names and recovery identifiers are retained for compatibility. They are not the product brand.
+AuroraWM is based on [GlazeWM](https://github.com/glzr-io/glazewm) and retains its GPL-3.0 license and attribution in `source/LICENSE.md` and upstream documentation. Release v1.1 updates the hardware monitoring package; the unchanged WM executable still displays AuroraWM v1.0 (Windows version resource 1.0.0.0). Internal executable names, config paths, IPC names and recovery identifiers are retained for compatibility. They are not the product brand.
 
 ## Release notes
 
-This is a captured working installation, not a newly tested Windows 11 build. The export requires the known source checksums to match; optional missing test fixtures are recorded separately. Review source and binaries before publishing, including third-party license and attribution requirements. Personal session data, credentials, private keys and the AMD SDK are not included. The release binaries are separately packaged from the source tree; new-machine signing occurs locally.
+This is a captured working installation, not a newly tested Windows 11 build. The update preserves the existing WM executable and verifies the tested collector against its local build record. Review source and binaries before publishing, including third-party license and attribution requirements. Personal session data, credentials, private keys and the AMD SDK are not included. The release binaries are separately packaged from the source tree; new-machine signing occurs locally.

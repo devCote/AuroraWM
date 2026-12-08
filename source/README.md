@@ -1,4 +1,4 @@
-# GlazeWM Ultra — Aurora Edition
+# AuroraWM — source workspace
 
 > **Development candidate (Phase 1C).** Phase 1B passed local Windows tests; Phase 1C is not yet Windows-validated. Replace WM, CLI and Watcher together (Watcher now requires parent creation time). Only manifest-owned packages support `-Update`; explicit `Rollback.ps1 -RecoverInterrupted` restores a missing destination from a verified `.previous-*` backup. No V3 migration or live replacement before acceptance. [Phase 1C acceptance](docs/PHASE_1C_ACCEPTANCE.md).
 
@@ -13,7 +13,7 @@ Independent experimental fork of [GlazeWM v3.10.1](https://github.com/glzr-io/gl
 - Native Rust window manager with a primary-monitor Aurora Cyan bar: 52 px canvas, 44 px islands, workspaces, active title/application icon, clock, language, tiling direction, resize and save indicators.
 - Direct2D / DirectWrite software rendering, vector icons, cached text layouts and paths, partial redraw of hardware and direction islands, animation timer only when needed.
 - Windows SMTC media metadata and controls, Core Audio, network and Bluetooth controls, experimental Explorer tray integration. Proton VPN button launches the client; it does not manage VPN connections.
-- CPU/RAM through Windows APIs; NVIDIA GPU, VRAM, memory-controller activity and temperature through NVML when available. Optional AMD CPU package temperature collector in Rust with a small C++ SDK bridge. No Python, Qt or CLR in the Aurora runtime.
+- CPU/RAM through Windows APIs; NVIDIA GPU, VRAM, memory-controller activity and temperature through NVML when available. Optional native Rust AMD/Intel CPU temperature collector via PawnIO. No Python, Qt or CLR in the Aurora runtime.
 - Native session snapshots, window matching, workspace/tree/proportion/focus reconstruction, asynchronous allowlisted application launching and incremental recovery. Protected snapshots and history for manual saves. No automatic elevation of applications.
 
 ## Quick start (Windows x64)
@@ -43,7 +43,7 @@ Normal mode cannot reliably manage elevated windows. To enable UIAccess, build w
 
 ### Optional CPU temperature
 
-On supported AMD Ryzen systems, install the official [AMD Ryzen Master Monitoring SDK](https://www.amd.com/en/developer/ryzen-master-monitoring-sdk.html) (3.1.x tested design) in its default protected location. Run `sensors/Build-RustSensors.ps1` from a normal shell, then `sensors/Install.ps1` from an elevated shell under the same interactive account. The installer verifies three fresh temperature frames and registers an interactive elevated scheduled task. Do not run it alongside another writer of the legacy shared memory protocol. Removal: `sensors/Uninstall.ps1` as administrator. The proprietary SDK, headers, drivers and binaries are not distributed. Intel/unsupported CPUs can use the core without this collector; temperature may be unavailable. NVIDIA metrics are likewise conditional on NVML.
+The current optional collector uses PawnIO; AMD SDK and the C++ bridge are no longer required. See [sensor documentation](sensors/README.md). Run `sensors/Install.ps1 -InstallDriver -BuildFromSource` from an elevated PowerShell under the same interactive account. The main repository installer can enable this via `-InstallSensors`. AMD Ryzen 7 7700 validated by the user; Intel is implemented but not yet hardware-validated. Older development reports below are historical.
 
 ## Controls
 
@@ -94,4 +94,4 @@ Primary-monitor bar; multi-monitor/DPI behavior needs broader validation. Tray i
 
 ## Credits and license
 
-Based on GlazeWM by glzr-io and contributors. Upstream license and documentation are preserved. Modifications are identified in this README and [CHANGELOG.md](CHANGELOG.md). GPL-3.0; see [LICENSE.md](LICENSE.md). AMD SDK and NVIDIA driver components are separately obtained under their respective terms. No proprietary SDK binaries or private signing materials are included. Review third-party dependency terms before distributing binaries. See [ROADMAP.md](ROADMAP.md) for release gates.
+Based on GlazeWM by glzr-io and contributors. Upstream license and documentation are preserved. Modifications are identified in this README and [CHANGELOG.md](CHANGELOG.md). GPL-3.0; see [LICENSE.md](LICENSE.md). PawnIO and NVIDIA driver components are separately obtained under their respective terms. No proprietary SDK binaries or private signing materials are included. Review third-party dependency terms before distributing binaries. See [ROADMAP.md](ROADMAP.md) for release gates.

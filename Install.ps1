@@ -1,5 +1,5 @@
-[CmdletBinding()]
-param([switch]$CreateLocalCertificate,[string]$CertificateThumbprint,[switch]$BuildFromSource)
+﻿[CmdletBinding()]
+param([switch]$CreateLocalCertificate,[string]$CertificateThumbprint,[switch]$BuildFromSource,[switch]$InstallSensors)
 $ErrorActionPreference='Stop'
 $identity=[Security.Principal.WindowsIdentity]::GetCurrent()
 if (!([Security.Principal.WindowsPrincipal]::new($identity)).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Run this installer elevated, using the same desktop account. Start WM afterwards from a normal shell.' }
@@ -47,4 +47,10 @@ New-Item -Path $run -Force | Out-Null
 New-ItemProperty -Path $run -Name $runName -PropertyType String -Value $cmd | Out-Null
 Write-Host 'Installed signed WM. Autostart enabled. Start from normal PowerShell or sign out and in.' -ForegroundColor Green
 Write-Host ('powershell.exe -NoProfile -ExecutionPolicy Bypass -File "{0}"' -f $launcher)
-Write-Host 'Optional AMD temperature collector: see README. No AMD SDK or third-party driver is installed automatically.'
+if ($InstallSensors) {
+    $sensor=Join-Path $PSScriptRoot 'sensors\Install.ps1'
+    if (!(Test-Path -LiteralPath $sensor)) { $sensor=Join-Path $PSScriptRoot 'source\sensors\Install.ps1' }
+    try {
+        if ($BuildFromSource) { & $sensor -InstallDriver -BuildFromSource } else { & $sensor -InstallDriver }
+    } catch { Write-Warning "WM installed; optional sensor setup failed: $_. Retry the sensor installer separately." }
+} else { Write-Host 'Optional AMD/Intel sensors: use -InstallSensors or run sensors/Install.ps1 -InstallDriver. No SDK required.' }
