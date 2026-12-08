@@ -1,0 +1,990 @@
+﻿[
+    {
+        "SHA256":  "4C9C8866CDCD179F3D6442EA6397D093E1450998B29DB4A51596B328D2A3AAA9",
+        "Path":  ".cargo/config.toml"
+    },
+    {
+        "SHA256":  "2DCC7189A40B685A789CCBCD2DECA7429AB27F659E80D05C3EE5903F2DCB7333",
+        "Path":  ".editorconfig"
+    },
+    {
+        "SHA256":  "C094F4CBC8E6EE1DF60F464C39C8784CCDFE3D76324D147C8C68B463C2C5D7DD",
+        "Path":  ".gitattributes"
+    },
+    {
+        "SHA256":  "C8C11F29FC64595AD08BF22661C07B95A8942D35A56973D9683ADBBBA37FD926",
+        "Path":  ".github/workflows/build.yml"
+    },
+    {
+        "SHA256":  "AD9FCF3B2C39B662845CE05EB618CE571818B09C31B1F33A7A3EACDC29190574",
+        "Path":  "AutoStart.ps1"
+    },
+    {
+        "SHA256":  "98CC8EF1DA7688A1974A51928F4DED841D6D6C90CEAB0875A6625580E7D74690",
+        "Path":  "Build.ps1"
+    },
+    {
+        "SHA256":  "52A39518677524A8184F0A6344D63827DD720BCE45F40BAB8921DA9B0C75010D",
+        "Path":  "CHANGELOG.md"
+    },
+    {
+        "SHA256":  "3E4DADD37CC886A3EF99C8097805CDED717417CAE9F8B903B1EE02C189FEF96E",
+        "Path":  "Cargo.lock"
+    },
+    {
+        "SHA256":  "A764572735C005DBDC56E81538E711161849C05101514968619BFBF5A8E1F36C",
+        "Path":  "Cargo.toml"
+    },
+    {
+        "SHA256":  "B5017CC154CD3C3A5BAFF89599CF1C8C69FA2A3E202CB6B51159953B88109436",
+        "Path":  "Install.ps1"
+    },
+    {
+        "SHA256":  "230184F60BAE2FEAF244F10A8BAC053C8FF33A183BCC365B4D8B876D2B7F4809",
+        "Path":  "LICENSE.md"
+    },
+    {
+        "SHA256":  "8F2AFBE3CA025146E8DFC5D47A9CFBE0A524DCAA14E5F3A2A7497971AA659B5E",
+        "Path":  "PackageTransaction.ps1"
+    },
+    {
+        "SHA256":  "7663A86680A9E694512E9DF214C9CB27152CE6454A0FC4A12E44CD5AB42B0B63",
+        "Path":  "README.md"
+    },
+    {
+        "SHA256":  "75296040ECB5140C315FABABA583B44BD6079F633A5C537ADF9F66E3D281DE8E",
+        "Path":  "README.ru.md"
+    },
+    {
+        "SHA256":  "062E32995B5E99C8074DC8AC85E5C32DB80EAF9BE4DBCD817380916FE49CBEFC",
+        "Path":  "ROADMAP.md"
+    },
+    {
+        "SHA256":  "2BAEA2656043BB94B1B5EE2B6166092594FABCF7B49831E91970FF2DC4DEDE51",
+        "Path":  "Rollback.ps1"
+    },
+    {
+        "SHA256":  "2D1638D2F322D540DC5CE162818F8177138466B40243B1199E36999198E05499",
+        "Path":  "UPSTREAM-CONTRIBUTING.md"
+    },
+    {
+        "SHA256":  "583E4911D9D992804DEB996E869C7D8848593554E689E79C03110298D8A17DEC",
+        "Path":  "UPSTREAM-README.md"
+    },
+    {
+        "SHA256":  "5E9C2EF9F299C14565AF3989A21A30A0EA528AEEEA70E1B30DC56F1F93235E3A",
+        "Path":  "UPSTREAM-README_zh.md"
+    },
+    {
+        "SHA256":  "824256853CB5BD96151822763B8BD086D35986F39DA1DF04B6FCD340ED3C038C",
+        "Path":  "Uninstall.ps1"
+    },
+    {
+        "SHA256":  "0320B1C5472D990EBA6104073FDAF542F0180A9520FDFCC7C6DF1B31755337F1",
+        "Path":  "clippy.toml"
+    },
+    {
+        "SHA256":  "CB7DF70D942A8F37588B7B41AF381CD31F3FC6EFD7901CC03CE410755B94C942",
+        "Path":  "packages/wm-cli/Cargo.toml"
+    },
+    {
+        "SHA256":  "8CD1F033292452565E5773C90755FBACFAFBF90E76DF3547F90AB115BD07C240",
+        "Path":  "packages/wm-cli/build.rs"
+    },
+    {
+        "SHA256":  "9911156EB23B3592372277EDF6B6F8764951B1F300273B21FDFD8CA4B5890475",
+        "Path":  "packages/wm-cli/src/lib.rs"
+    },
+    {
+        "SHA256":  "77CBD45A5DC718A1E5CB818D259C654CFFCB11DEA29D416BE3AC9118E57B7B0D",
+        "Path":  "packages/wm-cli/src/main.rs"
+    },
+    {
+        "SHA256":  "6713953A87701D318E3B4D984FB7B3C3F31E3CD4B469505CED5D9803828C7091",
+        "Path":  "packages/wm-common/Cargo.toml"
+    },
+    {
+        "SHA256":  "9AA8440FCCF39945BCEFAD203DFD9BE5C7AFE089AFF9AAE97D37124F96DD5076",
+        "Path":  "packages/wm-common/src/active_drag.rs"
+    },
+    {
+        "SHA256":  "AF87127736D003B9886B30243BAC112E99EA523C5C42641F5E9057FFEB33C270",
+        "Path":  "packages/wm-common/src/app_command.rs"
+    },
+    {
+        "SHA256":  "2A89D68D0E660ECA730C2461D064E86E4F2B12C6E03D63B5287E1907D6691394",
+        "Path":  "packages/wm-common/src/display_state.rs"
+    },
+    {
+        "SHA256":  "575782137A75C29D22B20F55282839F45599E446F3355869843F434990CEE968",
+        "Path":  "packages/wm-common/src/dtos/container_dto.rs"
+    },
+    {
+        "SHA256":  "C8C5E9E1EF69A6A901488E7F4C68AB64039ED6C156DDAC2E16ACB8B1EECAB0EF",
+        "Path":  "packages/wm-common/src/dtos/mod.rs"
+    },
+    {
+        "SHA256":  "3ACAF3D20F016BCC95F0A4DAD278233A9AB527A68F77E7625A9A95674A5AAE28",
+        "Path":  "packages/wm-common/src/dtos/monitor_dto.rs"
+    },
+    {
+        "SHA256":  "411434F9AC3F358D51E8B68B98700279D5D2ADEDA08426E163A1672D9751B963",
+        "Path":  "packages/wm-common/src/dtos/root_container_dto.rs"
+    },
+    {
+        "SHA256":  "DE1938C2F23F0955E5FDAE4B73B135054CA38F5D19280DFD524C6BB350F26701",
+        "Path":  "packages/wm-common/src/dtos/split_container_dto.rs"
+    },
+    {
+        "SHA256":  "1AA29D4E0FFC3767F85C401395C2C6014BCDD4C2814408770A237E73670F86AF",
+        "Path":  "packages/wm-common/src/dtos/window_dto.rs"
+    },
+    {
+        "SHA256":  "87DF378B6F1FD2CBE4239114F319E249F04CF1E1093A4E7DA2B8D90C6D661F6E",
+        "Path":  "packages/wm-common/src/dtos/workspace_dto.rs"
+    },
+    {
+        "SHA256":  "39ACD36392FD4642FAC106E74DF2F0346CFEB1D2BE6401CAF79CFD4A968E032D",
+        "Path":  "packages/wm-common/src/hide_corner.rs"
+    },
+    {
+        "SHA256":  "E4B08FB2494850653BF98BEDA58774A9B6F1541DAFB6B83C7DA0B44100D2780E",
+        "Path":  "packages/wm-common/src/ipc.rs"
+    },
+    {
+        "SHA256":  "300D90656440B7313057D700E3C55BFD1917EBA3B7CC07420C2960C3BF722F38",
+        "Path":  "packages/wm-common/src/lib.rs"
+    },
+    {
+        "SHA256":  "C32FFB4D2E58E6AF5884051B3D938470F686FEDDCC5F3C88DB580B52A4E45471",
+        "Path":  "packages/wm-common/src/parsed_config.rs"
+    },
+    {
+        "SHA256":  "C01F413EE0828D1209A7D4BE9EB35A0A28309E3B5CA1EE46F47EF98B874240B8",
+        "Path":  "packages/wm-common/src/tiling_direction.rs"
+    },
+    {
+        "SHA256":  "772EF32450BE921A3D54324F09DFE48D4081AE3782BBDBD4968CDCEB45E7828F",
+        "Path":  "packages/wm-common/src/utils/iterator_ext.rs"
+    },
+    {
+        "SHA256":  "7E1E9F14F5122111B4205727D3E5A7FD77ABFC814E8AFCDB75376C2AC49E52A2",
+        "Path":  "packages/wm-common/src/utils/mod.rs"
+    },
+    {
+        "SHA256":  "9313A0645B09152C08E603021139A8990612893BC57505C1762648A912C4A947",
+        "Path":  "packages/wm-common/src/utils/try_warn.rs"
+    },
+    {
+        "SHA256":  "0E4C2A8D78D92E1D4DD4A760D0414B0C44D04F7462D1A328AE0971D27786A127",
+        "Path":  "packages/wm-common/src/utils/vec_deque_ext.rs"
+    },
+    {
+        "SHA256":  "922DAEEB40F625B3644A65A26A8CFEF27356CE2A3AA0C8E9C42B603C5DDCDCD7",
+        "Path":  "packages/wm-common/src/window_state.rs"
+    },
+    {
+        "SHA256":  "91B1FD5E0C1A7066A67DF02B61562634FCC3B343A44A2C038CAFD42DBC2D31FE",
+        "Path":  "packages/wm-common/src/wm_event.rs"
+    },
+    {
+        "SHA256":  "F4AF3C29B9DB5920A9048BA299B45B8073403A3567BFC2B48493D4D3E5085DEC",
+        "Path":  "packages/wm-ipc-client/Cargo.toml"
+    },
+    {
+        "SHA256":  "1F722D4A72227476F4EB925156DE52368E025A633AC585C4AD3001D389EE9718",
+        "Path":  "packages/wm-ipc-client/src/identity.rs"
+    },
+    {
+        "SHA256":  "3D81CA00DC196423611B31F295908B6EF3F253811BF706A436653D9A1358DBC9",
+        "Path":  "packages/wm-ipc-client/src/lib.rs"
+    },
+    {
+        "SHA256":  "0A7342568E40CAF2404791C9EBE7308278D1665F56E04E640F05D24F3BFC6A73",
+        "Path":  "packages/wm-ipc-client/src/native.rs"
+    },
+    {
+        "SHA256":  "636DA385367FFD7FBA42B42594A9FA7477FF51DB9FFA8D0595FD43B33A8DD239",
+        "Path":  "packages/wm-ipc-client/src/protocol.rs"
+    },
+    {
+        "SHA256":  "7E7951D20B842058A9E1E850A850CA67665F51350DBFC7DF8B7F6C2606871E0D",
+        "Path":  "packages/wm-ipc-client/tests/session_gate.rs"
+    },
+    {
+        "SHA256":  "88AFE70C8BD92BD84184430275513E867B654513AC3A6DDAEB2CBD823FCAA40F",
+        "Path":  "packages/wm-ipc-client/tests/transport_bench.rs"
+    },
+    {
+        "SHA256":  "338A8E17CD8BD0256C0751708E623732EEEDEAFDB55A733B00042357BD827A13",
+        "Path":  "packages/wm-macros/Cargo.toml"
+    },
+    {
+        "SHA256":  "B9113D463097ABB2DE3CBCFA486396C6F81FF094033A97F92E47CD134C02FB62",
+        "Path":  "packages/wm-macros/src/common/attributes.rs"
+    },
+    {
+        "SHA256":  "B84E790393ADE3AA3275805C87A7491C9D2DF73D9F700B18F358EDA7E26042A9",
+        "Path":  "packages/wm-macros/src/common/branch.rs"
+    },
+    {
+        "SHA256":  "91C2415F6FE4F4C34B97A1A17D4B70CB1D2FCF26CDA0BB18F56045683CAF1FAE",
+        "Path":  "packages/wm-macros/src/common/error_handling.rs"
+    },
+    {
+        "SHA256":  "F7CAB8DFE97703030A8344B6ACE8FA9875648D6C9E4A2213A206E31FA6BCB595",
+        "Path":  "packages/wm-macros/src/common/examples.rs"
+    },
+    {
+        "SHA256":  "09101D0DF9C08545C45A6924E61E01833238273AAFD05F3AC6BC6067BE8E7173",
+        "Path":  "packages/wm-macros/src/common/mod.rs"
+    },
+    {
+        "SHA256":  "0E31E9F97FF7EA3E77964587FF16D965D2F489785C1B5FB634131FD09C1822F3",
+        "Path":  "packages/wm-macros/src/common/named_parameter.rs"
+    },
+    {
+        "SHA256":  "3ABADE5B7935573D8767CDFC08B6C0E6BD19046B85FF26825213039919C77D77",
+        "Path":  "packages/wm-macros/src/common/parenthesized.rs"
+    },
+    {
+        "SHA256":  "83DD3425BBB82E0665E13228FC8EA6AAF786D182E413DEB3DBE13FD66BF1C7A5",
+        "Path":  "packages/wm-macros/src/common/peekable.rs"
+    },
+    {
+        "SHA256":  "0C1AF7AFCE9606E95D92EEC6884166E7FECB172D1FC8DDB3DCC6A28CDF90EF66",
+        "Path":  "packages/wm-macros/src/common/spanned_string.rs"
+    },
+    {
+        "SHA256":  "656597E818B116353A87AB9E80BF12EA684AA42D39CD752E745DD8585717AF5E",
+        "Path":  "packages/wm-macros/src/enum_from_inner/mod.rs"
+    },
+    {
+        "SHA256":  "6177F62C56702C5ED382A3082F0A22811699591CC564AA38EA7738497E1906F5",
+        "Path":  "packages/wm-macros/src/lib.rs"
+    },
+    {
+        "SHA256":  "6E618D1050129A5214A05FB191BB0686D72C71F69BBA477B987BF844981A4DE2",
+        "Path":  "packages/wm-macros/src/subenum/enum_attrs.rs"
+    },
+    {
+        "SHA256":  "5982F894FB3B87E839307737B8449E9B38EF3920BCBA32F914DD31C320BA68CE",
+        "Path":  "packages/wm-macros/src/subenum/mod.rs"
+    },
+    {
+        "SHA256":  "1BACAF72BE7FCA7575CD913F06A30DE812626D27A5CBAC0DCFB3E1160C827C5E",
+        "Path":  "packages/wm-macros/src/subenum/variant_attr.rs"
+    },
+    {
+        "SHA256":  "D33E85395E5F10F1EB68B38BFE3775CE6B22138F30053B49C6D02B8698F1E834",
+        "Path":  "packages/wm-platform/Cargo.toml"
+    },
+    {
+        "SHA256":  "BFA3514DFC365F8F47B1BB1B8EF8193CFBD855B059FB0BE9A939E85EDDC8768D",
+        "Path":  "packages/wm-platform/build.rs"
+    },
+    {
+        "SHA256":  "90D15B60DD8649D8077B1AE13883BA3E632A9812C8BC0464878E9C20BE4223FD",
+        "Path":  "packages/wm-platform/src/dispatcher.rs"
+    },
+    {
+        "SHA256":  "19304851DEE3112FE09A77EDBD617433B802D1645BAE2F22BE33E55060FB73B2",
+        "Path":  "packages/wm-platform/src/display.rs"
+    },
+    {
+        "SHA256":  "D0FF139E4930CC1DAD052B5FB3E51F624E7C24A281B3EE8F01E53747F40429E7",
+        "Path":  "packages/wm-platform/src/display_listener.rs"
+    },
+    {
+        "SHA256":  "524630B01EE716CEA0A75422717E4552DFE843EBA00A1A88143B47DBCF0B3B4C",
+        "Path":  "packages/wm-platform/src/error.rs"
+    },
+    {
+        "SHA256":  "045300BBC976693A29245AAD43D6F9E089DB180AD4B7838EFFC71E30A787CF67",
+        "Path":  "packages/wm-platform/src/event_loop.rs"
+    },
+    {
+        "SHA256":  "81578DF97D3C4280C3F659AA595A1ABD423F042B7D5C4ED7732503B5DB7599D5",
+        "Path":  "packages/wm-platform/src/keybinding_listener.rs"
+    },
+    {
+        "SHA256":  "97BC18831B33007E13AD62B94D720CAE5923CF53901E58E8DF75AB76AD1DDC5C",
+        "Path":  "packages/wm-platform/src/lib.rs"
+    },
+    {
+        "SHA256":  "C2114068536F39C0429BD7484774A91C4ADCA5A1297B7C02D621B235CFCE5FB9",
+        "Path":  "packages/wm-platform/src/models/color.rs"
+    },
+    {
+        "SHA256":  "1F43679827533B7C7CF863E97E5575D7306145E4F9858B413D451DE3AA79EF66",
+        "Path":  "packages/wm-platform/src/models/corner_style.rs"
+    },
+    {
+        "SHA256":  "655D787A2BB2E4FCC923594DC7FC2740088ABEA7FFB690D6093110098DB72361",
+        "Path":  "packages/wm-platform/src/models/delta.rs"
+    },
+    {
+        "SHA256":  "D433ABAF1A82CDA73179211B6F6782A3C7FBE7C14F9B5C716B7BDA48AFCCB8C6",
+        "Path":  "packages/wm-platform/src/models/direction.rs"
+    },
+    {
+        "SHA256":  "FCAF6E88A0E707D96C44107E1E06BB9578AABEB468B06E325B839240C6B61022",
+        "Path":  "packages/wm-platform/src/models/key.rs"
+    },
+    {
+        "SHA256":  "A9A740BAE34911CB5851EC95F4BBE0778893CCC04422196EBB94996C2D835C17",
+        "Path":  "packages/wm-platform/src/models/key_code.rs"
+    },
+    {
+        "SHA256":  "222AA4F3E7D4FB4D623F2A61A241D2AE98143B01F9023B40D8C7BA5D606D80FA",
+        "Path":  "packages/wm-platform/src/models/length_value.rs"
+    },
+    {
+        "SHA256":  "73F8996B2E92232936B8685F356965C07EB2EADDEC30B7261ACDFBF25F8FE098",
+        "Path":  "packages/wm-platform/src/models/mod.rs"
+    },
+    {
+        "SHA256":  "C697BC38425444D8ECC61C42D8DB1FEE7EC95017EE9E121B493D9F179D0260CF",
+        "Path":  "packages/wm-platform/src/models/opacity_value.rs"
+    },
+    {
+        "SHA256":  "03E958EDBF551FECE167007BDC5DA3B5A48179FFB93E7EAC7BD405BB9ED388E1",
+        "Path":  "packages/wm-platform/src/models/point.rs"
+    },
+    {
+        "SHA256":  "AD5D5A1958EB20DBA2274B77AB3CBB728415DEACF4B9C0BE0B6D35F0FF9B2890",
+        "Path":  "packages/wm-platform/src/models/rect.rs"
+    },
+    {
+        "SHA256":  "4F8DF56A6CA918CCA165B4C5F77C1174B7A0C4154B1FCF521DD0B2E92107945B",
+        "Path":  "packages/wm-platform/src/models/rect_delta.rs"
+    },
+    {
+        "SHA256":  "86C54A8F41DB34F30527939637C683B6EFAAEE079AC5929BA1B09512A6436D36",
+        "Path":  "packages/wm-platform/src/mouse_listener.rs"
+    },
+    {
+        "SHA256":  "FF4885092F9383473F9534D4E4CD38F88D5014F69A39EE0C96B88DC7C1E22DAF",
+        "Path":  "packages/wm-platform/src/native_window.rs"
+    },
+    {
+        "SHA256":  "08667B87ECEE6A649DDF815362F71831DB38433F9462FFCF12AAE4C71BC3BA00",
+        "Path":  "packages/wm-platform/src/platform_event.rs"
+    },
+    {
+        "SHA256":  "F77206E32BC2CDEBB1FCE6B078504D6AC07851D377FDB0BEB2AA194A9E558E95",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/application.rs"
+    },
+    {
+        "SHA256":  "8C0D3E6E29899AC8F27291700E245ED7E4825983C560A6E099E3146272D4ACBC",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/application_observer.rs"
+    },
+    {
+        "SHA256":  "377E495E51D1E16DAF3C17B8F679D437CD934BEF11842BACCDAE3D87B431C76C",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/ax_ui_element.rs"
+    },
+    {
+        "SHA256":  "6FEC379BD99237128539F46D7629F837ECCFFBC6A0136888151AF0D067821A99",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/ax_value.rs"
+    },
+    {
+        "SHA256":  "FF53C0233AF9775BB42E8D633FC06C4B04A8E1DE3C2C8522F8FCA1981A263A2D",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/display.rs"
+    },
+    {
+        "SHA256":  "9CAC66D64E4DD35541049E3CC6E3EE65B476EB388652A5D1E6C4A03FEF63AB6E",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/display_listener.rs"
+    },
+    {
+        "SHA256":  "F2B2C8D3444F0C130AD12FF747FBEE65B651B0229928DAC3FADB92BC3CB34991",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/event_loop.rs"
+    },
+    {
+        "SHA256":  "E06C033A74E9941ADEDB494ECBB0DBE6E5A7C3131056335456981EEA0A3A70E2",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/ffi.rs"
+    },
+    {
+        "SHA256":  "8F7AD25A8BB2EB278EA6BB9228CD59340B8907BCB5B47E77CCB86ABE507134A1",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/keyboard_hook.rs"
+    },
+    {
+        "SHA256":  "2E8E9EAB0E8AF3B895B6D02487B92F405044F74C47A7CF92D91CC33E00CC08BC",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/mod.rs"
+    },
+    {
+        "SHA256":  "E298A9164673C61B557ED2689B1CF68C87846C859CFCDCC8048449BA6F13DB27",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/mouse_listener.rs"
+    },
+    {
+        "SHA256":  "22261DF20BE94BAD5D4A4FF6244C78677388CB4497E07F42E63578A549A2B4A9",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/native_window.rs"
+    },
+    {
+        "SHA256":  "A985789368A7EF5A139DCE28B377AF6C35A3CC281BD17DD87A3EC946E0A1110E",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/notification_center.rs"
+    },
+    {
+        "SHA256":  "62595D6E4C0DB04DBCFA4CE89D060AD0C951E536464A00D7009ED285790B66EC",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/single_instance.rs"
+    },
+    {
+        "SHA256":  "F36968F3DB74F7323D0832F492C7B66B972D01ECC601AD67CBC0B42931116885",
+        "Path":  "packages/wm-platform/src/platform_impl/macos/window_listener.rs"
+    },
+    {
+        "SHA256":  "BCC8F03832E5296C84A547DCECACBB4CE87F1BEC10C1114ECDAC34DE6A5A7E00",
+        "Path":  "packages/wm-platform/src/platform_impl/mod.rs"
+    },
+    {
+        "SHA256":  "D6A9ECA1E06486630F14CCD70E34BF382676E7A16D5D609ED4487F9C7B536D0B",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/a04_dispatcher_tests.rs"
+    },
+    {
+        "SHA256":  "0735017A4BC9FDD2BF17F00EBE7AB13ABF2739003F79867D7643B3B23EFD3EB4",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/a04_queue_tests.rs"
+    },
+    {
+        "SHA256":  "43AF40A982F8098082DB0E2914D1387534F72E55AFC4409AFB0851B3F6061D72",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/a04_win32_tests.rs"
+    },
+    {
+        "SHA256":  "344F88C30F76A0481173D9BD878DECFFFEF876B775A5A99B89FCB267ED6C68DC",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/com.rs"
+    },
+    {
+        "SHA256":  "98B0A7B7234A8DFAC86E3DD0CFE1FDEA3A38D31AC2C54C62942A7FB011FF843E",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/dispatch_queue.rs"
+    },
+    {
+        "SHA256":  "79F986B9ADAB6C5C96723AF2406FB3947BDF4D7B9FF08B87739BC3DFE437DDC7",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/display.rs"
+    },
+    {
+        "SHA256":  "0D0CC94CFE09EFAAD0483D075482B843AD1ACC5EE359068F5DCFD72694ACC384",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/display_listener.rs"
+    },
+    {
+        "SHA256":  "D90D6F69F33136F04B8DC4273B19E3461B701FD214666A9399B51BEE89841EEC",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/event_loop.rs"
+    },
+    {
+        "SHA256":  "E0CD2840559BED30B4A04BB54D1716738F850A2BCB9BCB4867C805A4ABBFE014",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/keyboard_hook.rs"
+    },
+    {
+        "SHA256":  "B0F28C6255BBA25CC50625640772D84006EB9E6486EC26C1817B502BB0AA1A96",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/mod.rs"
+    },
+    {
+        "SHA256":  "429881D12A2A5C4BED5E5B08FDB8562D87F88413D5664C2AE6DF20D29704A028",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/mouse_listener.rs"
+    },
+    {
+        "SHA256":  "A44E1200B2F998E451BA28B92815C5737246FE463535C4BB4E8B3F311B83C0C6",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/native_window.rs"
+    },
+    {
+        "SHA256":  "57838E8777B2636EF2818A8ABC4B6ED50423FE46E28B9F76912A7CAE003C4F3D",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/scoped_dispatch.rs"
+    },
+    {
+        "SHA256":  "79460A0A3A4BF40BA4D49A5A14376E128F1D75C829B90543DFE86415B0A5DA56",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/single_instance.rs"
+    },
+    {
+        "SHA256":  "6B79BA3DAE671DAB7E7A21470D6C5BCD3E1CDC11FDA773FD9D9925178E00E5F1",
+        "Path":  "packages/wm-platform/src/platform_impl/windows/window_listener.rs"
+    },
+    {
+        "SHA256":  "E4BD4E9AB03BCFC0ACBE7E06466DC424CD698B04E0F30AF650D73568A91D87F3",
+        "Path":  "packages/wm-platform/src/single_instance.rs"
+    },
+    {
+        "SHA256":  "1D4395CDA1A68E954DAD3793B6AD7B51FB5150CB76FDA7C0F6B8698B3B49BD70",
+        "Path":  "packages/wm-platform/src/test.rs"
+    },
+    {
+        "SHA256":  "6D11B79553A8176BC8217D858499B868B0183C7AAB1D335946BB1D9D90CA34FC",
+        "Path":  "packages/wm-platform/src/thread_bound.rs"
+    },
+    {
+        "SHA256":  "EC19630E05C32445D5A934584AEFE22DDC4C4F441CF9B157733350267B5A3C33",
+        "Path":  "packages/wm-platform/src/window_listener.rs"
+    },
+    {
+        "SHA256":  "F9209AE94543450567FA4A93E7B9DDCB5250E1467BF25B654E6D5B49E9BB2E99",
+        "Path":  "packages/wm-platform/src/window_recovery.rs"
+    },
+    {
+        "SHA256":  "F86B92904E636E84EEAD9A49AE3939A67FC56B7CC7FEEB83E0DD8CB60A2999D9",
+        "Path":  "packages/wm-watcher/Cargo.toml"
+    },
+    {
+        "SHA256":  "48E24498587CCCDE4D21696CF42AB01BAA5FCCFEEA76D7809C63AE75A8352CF2",
+        "Path":  "packages/wm-watcher/build.rs"
+    },
+    {
+        "SHA256":  "BB53CC3B931F7C122FF951293EE82951DCAC9922B7F8D7FEAA6FB8333F023B41",
+        "Path":  "packages/wm-watcher/src/main.rs"
+    },
+    {
+        "SHA256":  "F425926B2C9203920ECA1F4C5458DD245A62E21518E316A0FFE6FF9946706587",
+        "Path":  "packages/wm/Cargo.toml"
+    },
+    {
+        "SHA256":  "27E9D89234F75C7516F94B84D52BD9583D88468D2097C8EDDDF2517651BFFD6B",
+        "Path":  "packages/wm/build.rs"
+    },
+    {
+        "SHA256":  "8B1C7C5FE975D2822A8437966386CF849EC6A1FF0AF87B0DF4F78799FC97C8AD",
+        "Path":  "packages/wm/src/commands/container/attach_container.rs"
+    },
+    {
+        "SHA256":  "3898A6D0CD33EA3BEC077AC014AB87E97A4FE478B57A95B42CBF6CB4207C85E6",
+        "Path":  "packages/wm/src/commands/container/detach_container.rs"
+    },
+    {
+        "SHA256":  "6E190703E95020535E242DF412871F161C81A1D208349EDD9F0B19628AC96E0A",
+        "Path":  "packages/wm/src/commands/container/flatten_child_split_containers.rs"
+    },
+    {
+        "SHA256":  "3191D62D58D2751EB35BB06AEA195966CED8ED511519CF41D0789E7129F5C54F",
+        "Path":  "packages/wm/src/commands/container/flatten_split_container.rs"
+    },
+    {
+        "SHA256":  "BD24D4AFC2AD2295FA46B796146DB020FC44F21F309914737D796E612EC774EB",
+        "Path":  "packages/wm/src/commands/container/focus_container_by_id.rs"
+    },
+    {
+        "SHA256":  "E41D2FCF5A5310BC4358CF2E00514D45105C898B4BF5A871EC3A2A978BC3505A",
+        "Path":  "packages/wm/src/commands/container/focus_in_direction.rs"
+    },
+    {
+        "SHA256":  "EDEE1D6D4735320FD236B90A809E83DF147D19B19CC440E87CFF366978B46485",
+        "Path":  "packages/wm/src/commands/container/focus_navigation_tests.rs"
+    },
+    {
+        "SHA256":  "E59694AD2DCB66E9A0B44502DD040EEFCD0A3AFBB739D6E820B402E5104A3999",
+        "Path":  "packages/wm/src/commands/container/mod.rs"
+    },
+    {
+        "SHA256":  "707EB7CC4BB564431314689798D992A3FDE91878980DBA310D6AEE56570A9A1B",
+        "Path":  "packages/wm/src/commands/container/move_container_within_tree.rs"
+    },
+    {
+        "SHA256":  "3EEDEB3189A0582DFC535EC85A7E7598CC435A0708B769AA55ABF7B2FCDF6BAE",
+        "Path":  "packages/wm/src/commands/container/replace_container.rs"
+    },
+    {
+        "SHA256":  "58DE76AEE3A9526ECBE527AD688E8618010F2FE282AF34AE67D615132AA4EF2B",
+        "Path":  "packages/wm/src/commands/container/resize_tiling_container.rs"
+    },
+    {
+        "SHA256":  "733E0304602482A94A885BB100EB358FEC0821259F7D1E6DF453C1911C7578DA",
+        "Path":  "packages/wm/src/commands/container/set_focused_descendant.rs"
+    },
+    {
+        "SHA256":  "3ED7BA84FE83EB414BE794D835084866200C774BF77DEB6E834D02B9FBEB5464",
+        "Path":  "packages/wm/src/commands/container/toggle_tiling_direction.rs"
+    },
+    {
+        "SHA256":  "AD9748106EE49F5CFCA2A40C2E75E50DF55D341F83C4EB5941F03DE18BBC4CC4",
+        "Path":  "packages/wm/src/commands/container/wrap_in_split_container.rs"
+    },
+    {
+        "SHA256":  "0FE50C51E8E4A50982AD638FD5600C613D7F5C2EDD6C95BA9E5B0E12C35D6190",
+        "Path":  "packages/wm/src/commands/general/cycle_focus.rs"
+    },
+    {
+        "SHA256":  "78E3B6B6FEBF96269C66CCA70A82CDE7315DFFF785C14DA243DA55F2D256AAD9",
+        "Path":  "packages/wm/src/commands/general/disable_binding_mode.rs"
+    },
+    {
+        "SHA256":  "E60E3ADCFD993A5E48F7B0AE2B7593746622C90E81B712FA4C9E32E5312ACC48",
+        "Path":  "packages/wm/src/commands/general/enable_binding_mode.rs"
+    },
+    {
+        "SHA256":  "27C78A74BF1EEA268600E8F7E22D2BFEA83AD0DDB0AE54084CDEBBCFDEEA8EDB",
+        "Path":  "packages/wm/src/commands/general/mod.rs"
+    },
+    {
+        "SHA256":  "DFFEBF870A23814B9A4F4AE7985B831BD6A8AA9DB4D3DA8AEC6A922047054652",
+        "Path":  "packages/wm/src/commands/general/platform_sync.rs"
+    },
+    {
+        "SHA256":  "B65778C142A77402E832CE1BE6CB68F24E0EB3639D7B632E8386A39E1E9BF80B",
+        "Path":  "packages/wm/src/commands/general/reload_config.rs"
+    },
+    {
+        "SHA256":  "2CBE3311414624F1C7208849FBD6E86C838E3977A0E3F4BD44D63AB44BA777B9",
+        "Path":  "packages/wm/src/commands/general/shell_exec.rs"
+    },
+    {
+        "SHA256":  "AA5D198D165AFB610A7287338743ACE7C098ADD86C33BE26D2A54BBD98F53F06",
+        "Path":  "packages/wm/src/commands/general/toggle_pause.rs"
+    },
+    {
+        "SHA256":  "CC0C8F77AFE266B172E99CC8ABA936DC6E56EB28C2A1FC2C2A7E566299E17D3D",
+        "Path":  "packages/wm/src/commands/mod.rs"
+    },
+    {
+        "SHA256":  "D1E516BE379017819316C74280BCFBA93646BC9949B992C63D635D8DFF42B0D7",
+        "Path":  "packages/wm/src/commands/monitor/add_monitor.rs"
+    },
+    {
+        "SHA256":  "187520A5FC2B38502A9E420B47FACF2C4C6F26A9C137CCCEAD8B453ED9416EA4",
+        "Path":  "packages/wm/src/commands/monitor/focus_monitor.rs"
+    },
+    {
+        "SHA256":  "F5D50736410A38735643C0A91FBB1490C84A263CD46B119EA48C857CB3A42B4F",
+        "Path":  "packages/wm/src/commands/monitor/mod.rs"
+    },
+    {
+        "SHA256":  "B988207A0B69174FE7083CAC8F9B1E3127F9C853A3F7A70A07FA32D17FAB51B3",
+        "Path":  "packages/wm/src/commands/monitor/remove_monitor.rs"
+    },
+    {
+        "SHA256":  "856BFABE30F42E24D2A206BA796DA5190F10C89A1C0F8C5D5440D257D31D5FE7",
+        "Path":  "packages/wm/src/commands/monitor/sort_monitors.rs"
+    },
+    {
+        "SHA256":  "82FD31349EFD53B4C71AAD61694FFF360B9FE12373348B55F836BFB5DFB12286",
+        "Path":  "packages/wm/src/commands/monitor/update_monitor.rs"
+    },
+    {
+        "SHA256":  "F98FE1733AF597D656BB86FA63725E4DF2EEFDF7DD0CF0C13F758EB48FF6D6C4",
+        "Path":  "packages/wm/src/commands/window/ignore_window.rs"
+    },
+    {
+        "SHA256":  "49B747F3FEA3E1671E6E7E66B261C78B3F8B17F74E80AB3BF434B4C3D6ECB1BF",
+        "Path":  "packages/wm/src/commands/window/manage_window.rs"
+    },
+    {
+        "SHA256":  "0516547E5D54190CD8EF2C78BFF7275EF0C706E6352FD617DE21530C7256FB36",
+        "Path":  "packages/wm/src/commands/window/mod.rs"
+    },
+    {
+        "SHA256":  "4909321BE26E12EB0D5C992EB8B60662207375C4ED26AD23BF20D38CB7393916",
+        "Path":  "packages/wm/src/commands/window/move_window_in_direction.rs"
+    },
+    {
+        "SHA256":  "A0265F26C950F1C7F65CD7E81EDE3FB17940EE136DE4252D48E64CACE6A64602",
+        "Path":  "packages/wm/src/commands/window/move_window_to_workspace.rs"
+    },
+    {
+        "SHA256":  "7B8955875FFC0663F0EA718F81E6A2C40440C51615B6DC079EB8BE458B4AC0BF",
+        "Path":  "packages/wm/src/commands/window/resize_window.rs"
+    },
+    {
+        "SHA256":  "C8573FAB2F8EE2EFFD1481552D41847D8D59F1FB31ED8E95EF1CB7DA1105F86B",
+        "Path":  "packages/wm/src/commands/window/run_window_rules.rs"
+    },
+    {
+        "SHA256":  "8D91CD5FFABFE5FB484122139F1DF50FBB0CF9E8403F70C6C8DE6B6A5BFD8EC6",
+        "Path":  "packages/wm/src/commands/window/set_window_position.rs"
+    },
+    {
+        "SHA256":  "F0FA9DAE2E6C91C3B0BA8CB175440D56A27C53BDCF9DCEBA28D0ACFA7C5D7E65",
+        "Path":  "packages/wm/src/commands/window/set_window_size.rs"
+    },
+    {
+        "SHA256":  "DAAD546BC07781DF54005EB5AC3F65C6AD9B0256C8DD23F9FB71895945FA1887",
+        "Path":  "packages/wm/src/commands/window/unmanage_window.rs"
+    },
+    {
+        "SHA256":  "18E653A70E1A5AB907207F48C5CF062145D2DEBAD222DF31FFC4B7C25B8F068F",
+        "Path":  "packages/wm/src/commands/window/update_window_state.rs"
+    },
+    {
+        "SHA256":  "DECCD80A56A8ACD242BC404A98C37DAF927C0823E6256C1749EF3178D412E2E9",
+        "Path":  "packages/wm/src/commands/workspace/activate_workspace.rs"
+    },
+    {
+        "SHA256":  "6B630222030D15423742364C2DF752312C768D06920C49EDCEE04E1FC02E1E3B",
+        "Path":  "packages/wm/src/commands/workspace/deactivate_workspace.rs"
+    },
+    {
+        "SHA256":  "2D5887F04D8D585A4DEB958857C1E05AAEB0A2C2B83C30427C669423B7F018C8",
+        "Path":  "packages/wm/src/commands/workspace/focus_workspace.rs"
+    },
+    {
+        "SHA256":  "AB6AAB5603279AE19E54D7CB52C5EE2481093429B581546D045BCCB0B4DE1A39",
+        "Path":  "packages/wm/src/commands/workspace/mod.rs"
+    },
+    {
+        "SHA256":  "7BDDB80BB7C4C67EBBF84C612A9775136595D24FCA099A5FCE0C5AF23A10596D",
+        "Path":  "packages/wm/src/commands/workspace/move_workspace_in_direction.rs"
+    },
+    {
+        "SHA256":  "CE3B86387771223B16BA876706C991B3B84829625DBBD17A7D8AC0B74A5685E9",
+        "Path":  "packages/wm/src/commands/workspace/sort_workspaces.rs"
+    },
+    {
+        "SHA256":  "8D7A70E6DBF1AECD552846AACA8CB54277ED2CF202E9F8F216806586D7E9F99B",
+        "Path":  "packages/wm/src/commands/workspace/update_workspace_config.rs"
+    },
+    {
+        "SHA256":  "C4CCB4E98741C67B4002A6A3E297733362DC756A88B89029A9CF48663AFA4D57",
+        "Path":  "packages/wm/src/events/handle_display_settings_changed.rs"
+    },
+    {
+        "SHA256":  "E7F438517675918A9D8E818030004A559E2CC30DF5DFFE24E5F9E0FC54A6AD5E",
+        "Path":  "packages/wm/src/events/handle_mouse_move.rs"
+    },
+    {
+        "SHA256":  "004F05F01D2634F0DDA5C1F7E0F41B7DE75D102B36ADD0E120833A6A6664ECFE",
+        "Path":  "packages/wm/src/events/handle_window_destroyed.rs"
+    },
+    {
+        "SHA256":  "69081F53F38F6FFA46D2F841B14656241B2688305A7A6925BA599DFA95877644",
+        "Path":  "packages/wm/src/events/handle_window_focused.rs"
+    },
+    {
+        "SHA256":  "918E9E33B6995C702F524FCEA368E4AB7EFA172B9DAAA21D87495B6A3C061CE3",
+        "Path":  "packages/wm/src/events/handle_window_hidden.rs"
+    },
+    {
+        "SHA256":  "58DF754936837A4A31DF34A4CCE624A7E357FEC238EFD8F549F6A3D83F33AA6A",
+        "Path":  "packages/wm/src/events/handle_window_minimize_ended.rs"
+    },
+    {
+        "SHA256":  "389A428E9D9A389E2222054407030869CFD25176F93DD3E1A8B964739457D089",
+        "Path":  "packages/wm/src/events/handle_window_minimized.rs"
+    },
+    {
+        "SHA256":  "F53DB0392CDD930B66A9C5F1F0D91EEDCC0830A4DD007B340834A94452DBFA15",
+        "Path":  "packages/wm/src/events/handle_window_moved_or_resized.rs"
+    },
+    {
+        "SHA256":  "67A33EA3A39DBB47B9BD1AB5E3A0BFF9B1FD35DFD5F8B316FFF8A74E76FE8C82",
+        "Path":  "packages/wm/src/events/handle_window_moved_or_resized_end.rs"
+    },
+    {
+        "SHA256":  "9BA820768549EF5EA0E6DDCA4A3DB3851631D638A0C1FF77696A259209019C43",
+        "Path":  "packages/wm/src/events/handle_window_shown.rs"
+    },
+    {
+        "SHA256":  "9E114C294D22CFE8960DC7151B5EEAF55ED070A963591742A22A2834DAF4330B",
+        "Path":  "packages/wm/src/events/handle_window_title_changed.rs"
+    },
+    {
+        "SHA256":  "A8D3985A43E2A7982148B3E42EE94BBBE834C2121E3D26498819472ED45E40BE",
+        "Path":  "packages/wm/src/events/mod.rs"
+    },
+    {
+        "SHA256":  "74B18E621F9FEAAC37FD58927FD34363B0D2C225A9FE6B04A5BE63D686FBCD6D",
+        "Path":  "packages/wm/src/ipc_connection.rs"
+    },
+    {
+        "SHA256":  "2F5D5D2E9EED3BD8088806D59B740205FA856939B12252134A86C6B1CA205DEB",
+        "Path":  "packages/wm/src/ipc_server.rs"
+    },
+    {
+        "SHA256":  "113BDD71E8BBCE76AD5AFD6FB048E782B9BAD6C4A6443D977CBD955C5374A611",
+        "Path":  "packages/wm/src/main.rs"
+    },
+    {
+        "SHA256":  "8D497DC3F1BD1DBE0B4A5617A4CDA9818FD6DDD96E5A8F001F8737775C7447E5",
+        "Path":  "packages/wm/src/models/container.rs"
+    },
+    {
+        "SHA256":  "01FC0F82DBB4DE07D99C008287D0F0DD2E96CDDEF6487EFD52F0DADD66449885",
+        "Path":  "packages/wm/src/models/insertion_target.rs"
+    },
+    {
+        "SHA256":  "0C2BAC0F9029142DBCD7E4A0DB11E3B9ED5E95EEA271DDFCB846B209A7424220",
+        "Path":  "packages/wm/src/models/mod.rs"
+    },
+    {
+        "SHA256":  "EDA38AA38B58499D65177C9B55CC13957DC81A1F1BDFC358D7AED6265CB5E5F1",
+        "Path":  "packages/wm/src/models/monitor.rs"
+    },
+    {
+        "SHA256":  "EA1438C0AC2A4DE5992DB6BF7D01349E08061827E32A6DE0612A737E6BB1F36F",
+        "Path":  "packages/wm/src/models/native_monitor_properties.rs"
+    },
+    {
+        "SHA256":  "5094F63D4E84C280C6395508180D3F7DFF12656CA7C2BABF4BE47FE8C1C63DBA",
+        "Path":  "packages/wm/src/models/native_window_properties.rs"
+    },
+    {
+        "SHA256":  "4A2CC193040AEAAD8F6007938D3EB8092318F7DD6701793BE0BAA7CF3F71E176",
+        "Path":  "packages/wm/src/models/non_tiling_window.rs"
+    },
+    {
+        "SHA256":  "0DF72A4E79C440C4BF33A39FD7F1C21E8F77AAABE8F8A208D345D67AF625C696",
+        "Path":  "packages/wm/src/models/root_container.rs"
+    },
+    {
+        "SHA256":  "C6D6D77FDC6F11862F5ABBDE0B5036EAFA1D23D63688AA588BACF7355388D67E",
+        "Path":  "packages/wm/src/models/split_container.rs"
+    },
+    {
+        "SHA256":  "A51D636D3E89412884FC8F47FE0AD7C5652172E446C27D182BA81DA061425422",
+        "Path":  "packages/wm/src/models/tiling_window.rs"
+    },
+    {
+        "SHA256":  "417660DE7123439D1CD0619FD492B7ED603F40556D660F3B85E26B7F9182DF67",
+        "Path":  "packages/wm/src/models/workspace.rs"
+    },
+    {
+        "SHA256":  "4D10BBBA551863412C382B877E3C3C0018C1421D63FBE8C8F53657843C9D4301",
+        "Path":  "packages/wm/src/models/workspace_target.rs"
+    },
+    {
+        "SHA256":  "1F963BA00789648F06D6393A7CA5CA3340CA09113215D0EC3BAC7909A2B1F083",
+        "Path":  "packages/wm/src/native_appearance.rs"
+    },
+    {
+        "SHA256":  "B88D4949016C94FB1D20FA56E6237B5DE798D2D5628BF6FF205BC38426AD131F",
+        "Path":  "packages/wm/src/native_audio.rs"
+    },
+    {
+        "SHA256":  "6E14AC09E1380934F434773996682B08ACB6E3BCDC10B28CD2539B70E9045697",
+        "Path":  "packages/wm/src/native_bar.rs"
+    },
+    {
+        "SHA256":  "3334504FE0039B783512C2C632BF8A613C9C61C28F1FA4C397872406DCC2319B",
+        "Path":  "packages/wm/src/native_media.rs"
+    },
+    {
+        "SHA256":  "21C35925A65D437CB2AEFA682BCF76EB0B137989987AF4E0B0F13E869652035C",
+        "Path":  "packages/wm/src/native_network.rs"
+    },
+    {
+        "SHA256":  "D0F0FD66A3F3E421E4C00FDCE9658EA43F7B5291F807E5321B049102CD81231F",
+        "Path":  "packages/wm/src/native_popup.rs"
+    },
+    {
+        "SHA256":  "E0CF70FF4FA7C5EC9B00B9FBFF2C605E76B8D7F37E62C50BBB7E7D88D4B116F8",
+        "Path":  "packages/wm/src/native_session.rs"
+    },
+    {
+        "SHA256":  "95435523E45824FE85BD7000C3264E23679CC9795BD7D5338262EC5D0FD6A4CA",
+        "Path":  "packages/wm/src/native_tray.rs"
+    },
+    {
+        "SHA256":  "E8EFA596E2FCC16C7D8882CCA3C87CD27B544460FDC21186739A63699891E75F",
+        "Path":  "packages/wm/src/native_vector.rs"
+    },
+    {
+        "SHA256":  "021BC0EC79926D393E9FA091E3BD8981ECA2B8742C01D43AD72B2635AE773BAD",
+        "Path":  "packages/wm/src/pending_sync.rs"
+    },
+    {
+        "SHA256":  "C5E012252422365320F45F4F5EC0779520CF82CF0BDF517CB0F1617FDF0C8094",
+        "Path":  "packages/wm/src/session_a09_tests.rs"
+    },
+    {
+        "SHA256":  "65D2A17569888675DBF08FE3F8BAA631A1DF28612DE1873F578F0278BE797089",
+        "Path":  "packages/wm/src/session_storage.rs"
+    },
+    {
+        "SHA256":  "C8E5276C43CEFC56919D0BBC16A407AA296C70C0A5339FCDCC2868151A636E26",
+        "Path":  "packages/wm/src/sys_tray.rs"
+    },
+    {
+        "SHA256":  "8EEDD06DC022EAC7DCEDCC9CF9F964BCABB2C0239079BB04FE1C130BDBD31ADD",
+        "Path":  "packages/wm/src/traits/common_getters.rs"
+    },
+    {
+        "SHA256":  "9A95CFE1F7462F32B8CB3C445D609ACBBFAFEE9FD6AFDDF218307BB4D85AD4CE",
+        "Path":  "packages/wm/src/traits/mod.rs"
+    },
+    {
+        "SHA256":  "D36A2F729FB603639460B3F28F9176B668C1949EDC54184D4FA7B25E93050E34",
+        "Path":  "packages/wm/src/traits/position_getters.rs"
+    },
+    {
+        "SHA256":  "800E214A08C89B985D487CB2BC6AFFDD83E113E1440B6CB4D9736A4A1AE33BEC",
+        "Path":  "packages/wm/src/traits/tiling_direction_getters.rs"
+    },
+    {
+        "SHA256":  "A4C67BE3E5A8C167A4D3DE5426E0715B4E0D1951E6B323FAD7D3D12A51D80258",
+        "Path":  "packages/wm/src/traits/tiling_size_getters.rs"
+    },
+    {
+        "SHA256":  "707E84AECFC009B7B583E96C8F3B86A2BCE5D2D58AF09486403965B88B084617",
+        "Path":  "packages/wm/src/traits/window_getters.rs"
+    },
+    {
+        "SHA256":  "31BD03080FD640F0EC5A82F418DE4CBA012CC93A17D4297A7E41E31046EC6872",
+        "Path":  "packages/wm/src/user_config.rs"
+    },
+    {
+        "SHA256":  "0CBC7782789697DC177FEC95C30D4617CDF422329F47BC7C45097046E78ECE19",
+        "Path":  "packages/wm/src/watcher_supervisor.rs"
+    },
+    {
+        "SHA256":  "99A54B988EA07CCFBF331D102758BE8F93541B5C0F4DB618D4A27157E5D69956",
+        "Path":  "packages/wm/src/wm.rs"
+    },
+    {
+        "SHA256":  "9E7838FA9CD1DB56E20909E285979A06CE6080E09773BE5C7C7D3C7DFC2C4E53",
+        "Path":  "packages/wm/src/wm_state.rs"
+    },
+    {
+        "SHA256":  "01235E7E578B52C1DF51D86BE2FD85CBF85ECFA057EDF147F30A8925776150E4",
+        "Path":  "packages/wm/tests/workflow.rs"
+    },
+    {
+        "SHA256":  "2D8440B3BB7143C15B6A4F0E77A70F6D22A6E9988EC0F285CA945B3C5855902E",
+        "Path":  "resources/Info.plist"
+    },
+    {
+        "SHA256":  "49DCDE798B70451EBBB1ECF4C1F35A0E033311B95F030909BF2205D22DDF13AB",
+        "Path":  "resources/assets/cheatsheet.png"
+    },
+    {
+        "SHA256":  "52D511803729EA52A39FB9D7608F909A4512CCEAFAF4DF7FFE73ABD3FA4A9326",
+        "Path":  "resources/assets/cheatsheet_cn_ZH.png"
+    },
+    {
+        "SHA256":  "9DD9B1FB94C559BA20D4817DA8AF4771F34D2BAEC9C6FCA9D27B47863D9CEE25",
+        "Path":  "resources/assets/demo.webp"
+    },
+    {
+        "SHA256":  "C050813E11375A7DB65E9C2985CFBFE795DAF8F713105E2622E6757171DDC28D",
+        "Path":  "resources/assets/icon.ico"
+    },
+    {
+        "SHA256":  "ED58229D1E01E101264C1010F97B8B9DBA74286ECB3F143E3EA0A2980BC4AA4F",
+        "Path":  "resources/assets/icon.png"
+    },
+    {
+        "SHA256":  "07D0FF6308750FC38914DF0CD0EDF8F1CE8202D371B058DC5E960AE960008C08",
+        "Path":  "resources/assets/logo.svg"
+    },
+    {
+        "SHA256":  "8560E497ED12C938C979234B848F1055C40CE7AFEA6B0651D008DF18385318BE",
+        "Path":  "resources/assets/sample-config.yaml"
+    },
+    {
+        "SHA256":  "F657A2EED810E752DF8DC3DB2AA7DC0EFAE71B56E9DE36BE6B1364F9DAD9EE95",
+        "Path":  "rust-toolchain.toml"
+    },
+    {
+        "SHA256":  "2DF2255AA8799CA9F7A61F49302E456FD7627224172500D57DDFF382C3405CC4",
+        "Path":  "rustfmt.toml"
+    },
+    {
+        "SHA256":  "ECDDE2592EAFB281961C053BE6C6A66F1D403EB92D75574D135EE864849A3456",
+        "Path":  "sensors/Build-RustSensors.ps1"
+    },
+    {
+        "SHA256":  "523F92C57C7C73A523F105C4410C797FE50BC77C45928B0C2A19603320B412A4",
+        "Path":  "sensors/Install.ps1"
+    },
+    {
+        "SHA256":  "5CE6BE70620F918F35D60325408DC173CF9E873AAEA251ACE5BC48EBA17A104E",
+        "Path":  "sensors/Uninstall.ps1"
+    },
+    {
+        "SHA256":  "53EB382F015ED96BF3014A818ED6721DC3A86C44917F50A3F75E17B387881A58",
+        "Path":  "sensors/amd_bridge.cpp"
+    },
+    {
+        "SHA256":  "B585D0B0D084D0B223BE966B00113F98DEE571A146EDF600C3CD0A4E01F19E7D",
+        "Path":  "sensors/main.rs"
+    }
+]

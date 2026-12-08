@@ -1,0 +1,110 @@
+name: Windows validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'
+
+permissions:
+  contents: read
+
+env:
+  RUSTUP_TOOLCHAIN: nightly-2026-11-30
+  AURORA_FMT_TOOLCHAIN: 1.100.1
+  CARGO_PROFILE_RELEASE_LTO: thin
+  CARGO_INCREMENTAL: '0'
+  CARGO_TERM_COLOR: never
+  VERSION_NUMBER: 3.10.1
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [Full, Release]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install pinned toolchains
+        shell: powershell
+        run: |
+          rustup toolchain install $env:RUSTUP_TOOLCHAIN --profile minimal --component clippy --target x86_64-pc-windows-msvc
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if ('${{ matrix.mode }}' -eq 'Full') {
+              rustup toolchain install $env:AURORA_FMT_TOOLCHAIN --profile minimal --component rustfmt
+              if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+      - uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        if: github.event_name != 'schedule'
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+          key: cargo-windows-2022-x64-nightly-2026-11-30-${{ hashFiles('Cargo.lock') }}
+      - name: Validate
+        shell: powershell
+        run: .\scripts\Test-Aurora.ps1 -Mode ${{ matrix.mode }} -LogDirectory "$env:RUNNER_TEMP\aurora-validation" -ArtifactDirectory "$env:RUNNER_TEMP"
+      - name: AutoStart under PowerShell 7
+        if: matrix.mode == 'Full'
+        shell: pwsh
+        run: |
+          .\tests\AutoStart.Tests.ps1
+          .\tests\PackageTransaction.Tests.ps1
+      - name: Isolated interactive IPC
+        if: matrix.mode == 'Full'
+        shell: powershell
+        run: |
+          cargo test --locked --target x86_64-pc-windows-msvc -p wm-ipc-client --lib a03_native_mutual_auth_acl_restart -- --nocapture
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          cargo test --locked --target x86_64-pc-windows-msvc -p wm --bin glazewm a03_interactive_server_cli_events_and_stop -- --ignored --test-threads=1
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: validation-${{ matrix.mode }}
+          path: |
+            ${{ runner.temp }}/aurora-validation/*.log
+            ${{ runner.temp }}/aurora-validation/summary.json
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: matrix.mode == 'Release'
+        with:
+          name: aurora-windows-x64-standard-unsigned
+          path: ${{ runner.temp }}/aurora-standard/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: matrix.mode == 'Release'
+        with:
+          name: aurora-windows-x64-uiaccess-unsigned-requires-signing
+          path: ${{ runner.temp }}/aurora-uiaccess/
+          if-no-files-found: error
+
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      RUSTUP_TOOLCHAIN: stable
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install pinned checkers
+        run: |
+          cargo install cargo-audit --version 0.22.0 --locked
+          GOBIN="$HOME/.local/bin" go install github.com/zricethezav/gitleaks/v8@v8.24.3
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Audit locked dependencies and source history
+        shell: pwsh
+        run: ./scripts/Test-Aurora.ps1 -Mode Security -RequireSecurityTools -LogDirectory "$env:RUNNER_TEMP/aurora-security"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: security-validation
+          path: ${{ runner.temp }}/aurora-security/
+          if-no-files-found: warn
